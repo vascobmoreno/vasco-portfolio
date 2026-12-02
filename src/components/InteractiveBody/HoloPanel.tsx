@@ -123,40 +123,50 @@ function PanelContent({ zone }: { zone: Zone }) {
       <div className="text-[10px] font-mono text-[#00ffcc]/40 uppercase tracking-widest mb-4">Operation Log</div>
       <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.05 }}
         className="text-[15px] font-mono text-white font-semibold mb-0.5">
-        Damasco - Marta Moreno
-      </motion.div>
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.08 }}
-        className="text-[12px] font-mono text-[#00ffcc] mb-3">
-        3D Designer
-      </motion.div>
-      <Divider />
-      <div className="space-y-2">
-        <Bullet text="3D house models in SketchUp from AutoCAD plans" delay={0.1} />
-        <Bullet text="Complete interior and exterior modeling" delay={0.13} />
-        <Bullet text="Realistic materials and textures" delay={0.16} />
-        <Bullet text="Lighting and photorealistic V-Ray renders" delay={0.19} />
-      </div>
-      <Divider />
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.1 }}
-        className="text-[15px] font-mono text-white font-semibold mb-0.5">
         Deloitte Risk Advisory, S.A
       </motion.div>
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.15 }}
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.08 }}
         className="text-[12px] font-mono text-[#00ffcc] mb-3">
         Tech Analyst
       </motion.div>
       <Divider />
       <div className="space-y-2">
-        <Bullet text="IRM (Integrated Risk Management) module integration" delay={0.2} />
-        <Bullet text="VR (Vulnerability Response) module development" delay={0.27} />
-        <Bullet text="SecOps AI integration on ServiceNow" delay={0.34} />
+        <Bullet text="IRM (Integrated Risk Management) module integration" delay={0.1} />
+        <Bullet text="VR (Vulnerability Response) module development" delay={0.14} />
+        <Bullet text="SecOps AI integration on ServiceNow" delay={0.18} />
       </div>
       <Divider />
       <div className="flex flex-wrap gap-1.5">
         {['ServiceNow', 'JavaScript', 'IRM', 'VR', 'SecOps AI'].map((tag, i) => (
           <motion.span key={tag}
             initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.5 + i * 0.06 }}
+            transition={{ delay: 0.22 + i * 0.04 }}
+            className="text-[10px] font-mono text-[#00ffcc]/70 border border-[#00ffcc]/20 px-2 py-0.5 rounded"
+          >{tag}</motion.span>
+        ))}
+      </div>
+      <Divider />
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.42 }}
+        className="text-[15px] font-mono text-white font-semibold mb-0.5">
+        Damasco - Marta Moreno
+      </motion.div>
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.45 }}
+        className="text-[12px] font-mono text-[#00ffcc] mb-3">
+        3D Designer
+      </motion.div>
+      <Divider />
+      <div className="space-y-2">
+        <Bullet text="3D house models in SketchUp from AutoCAD plans" delay={0.48} />
+        <Bullet text="Complete interior and exterior modeling" delay={0.52} />
+        <Bullet text="Realistic materials and textures" delay={0.56} />
+        <Bullet text="Lighting and photorealistic V-Ray renders" delay={0.6} />
+      </div>
+      <Divider />
+      <div className="flex flex-wrap gap-1.5">
+        {['SketchUp', 'AutoCAD', 'V-Ray'].map((tag, i) => (
+          <motion.span key={tag}
+            initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.64 + i * 0.04 }}
             className="text-[10px] font-mono text-[#00ffcc]/70 border border-[#00ffcc]/20 px-2 py-0.5 rounded"
           >{tag}</motion.span>
         ))}

@@ -10,17 +10,6 @@ const experience: {
   tags: string[];
 }[] = [
   {
-    company: 'Damasco - Marta Moreno',
-    role: '3D Designer',
-    bullets: [
-      'Creating 3D architectural models of houses in SketchUp from AutoCAD plans.',
-      'Modeling complete interiors and exteriors with accurate structure and detail.',
-      'Applying realistic materials and textures to every surface.',
-      'Setting up lighting and producing photorealistic renders in V-Ray for client presentations.',
-    ],
-    tags: ['SketchUp', 'AutoCAD', 'V-Ray', '3D Modeling', 'Rendering'],
-  },
-  {
     company: 'Deloitte Portugal',
     role: 'Tech Analyst',
     period: 'May 2025 — Dec 2025',
@@ -31,6 +20,17 @@ const experience: {
       'Collaboration with cross-functional teams to deliver enterprise-grade ServiceNow solutions.',
     ],
     tags: ['ServiceNow', 'IRM', 'SecOps', 'JavaScript', 'AI Integration'],
+  },
+  {
+    company: 'Damasco - Marta Moreno',
+    role: '3D Designer',
+    bullets: [
+      'Creating 3D architectural models of houses in SketchUp from AutoCAD plans.',
+      'Modeling complete interiors and exteriors with accurate structure and detail.',
+      'Applying realistic materials and textures to every surface.',
+      'Setting up lighting and producing photorealistic renders in V-Ray for client presentations.',
+    ],
+    tags: ['SketchUp', 'AutoCAD', 'V-Ray'],
   },
 ];
 

@@ -33,7 +33,7 @@ const PROJECTS: Project[] = [
     github: "",
     live: "https://lavenuexperience.com",
     year: "2026",
-    status: "ongoing",
+    status: "completed",
     detail: {
       logo: "/lavenue_logo.png",
       longDescription:
