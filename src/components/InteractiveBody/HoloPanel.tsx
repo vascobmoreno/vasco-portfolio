@@ -76,7 +76,7 @@ function PanelContent({ zone }: { zone: Zone }) {
       {[
         ['Name', 'Vasco Moreno'],
         ['Title', 'Software Engineer'],
-        ['Age', '25'],
+        ['Age', '26'],
         ['Location', 'Fafe, Braga — Portugal'],
       ].map(([l, v], i) => (
         <motion.div key={l} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.06 * i }}>
@@ -121,6 +121,22 @@ function PanelContent({ zone }: { zone: Zone }) {
   if (zone === 'experience') return (
     <>
       <div className="text-[10px] font-mono text-[#00ffcc]/40 uppercase tracking-widest mb-4">Operation Log</div>
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.05 }}
+        className="text-[15px] font-mono text-white font-semibold mb-0.5">
+        Damasco - Marta Moreno
+      </motion.div>
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.08 }}
+        className="text-[12px] font-mono text-[#00ffcc] mb-3">
+        3D Designer
+      </motion.div>
+      <Divider />
+      <div className="space-y-2">
+        <Bullet text="3D house models in SketchUp from AutoCAD plans" delay={0.1} />
+        <Bullet text="Complete interior and exterior modeling" delay={0.13} />
+        <Bullet text="Realistic materials and textures" delay={0.16} />
+        <Bullet text="Lighting and photorealistic V-Ray renders" delay={0.19} />
+      </div>
+      <Divider />
       <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.1 }}
         className="text-[15px] font-mono text-white font-semibold mb-0.5">
         Deloitte Risk Advisory, S.A

@@ -116,7 +116,7 @@ export default function Hero() {
           transition={{ delay: 1 }}
           className="text-gray-500 max-w-xl mx-auto mb-10 leading-relaxed"
         >
-          25-year-old software engineer from Fafe, Portugal — motivated to learn,
+          26-year-old software engineer from Fafe, Portugal — motivated to learn,
           ready for new challenges, and focused on continuous growth.
         </motion.p>
 

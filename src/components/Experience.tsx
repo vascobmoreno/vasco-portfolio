@@ -2,7 +2,24 @@ import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import SectionHeading from './SectionHeading';
 
-const experience = [
+const experience: {
+  company: string;
+  role: string;
+  period?: string;
+  bullets: string[];
+  tags: string[];
+}[] = [
+  {
+    company: 'Damasco - Marta Moreno',
+    role: '3D Designer',
+    bullets: [
+      'Creating 3D architectural models of houses in SketchUp from AutoCAD plans.',
+      'Modeling complete interiors and exteriors with accurate structure and detail.',
+      'Applying realistic materials and textures to every surface.',
+      'Setting up lighting and producing photorealistic renders in V-Ray for client presentations.',
+    ],
+    tags: ['SketchUp', 'AutoCAD', 'V-Ray', '3D Modeling', 'Rendering'],
+  },
   {
     company: 'Deloitte Portugal',
     role: 'Tech Analyst',
@@ -46,9 +63,11 @@ export default function Experience() {
                   <h3 className="text-xl font-semibold text-white">{job.company}</h3>
                   <p className="text-primary font-mono text-sm mt-1">{job.role}</p>
                 </div>
-                <span className="font-mono text-xs text-gray-500 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
-                  {job.period}
-                </span>
+                {job.period && (
+                  <span className="font-mono text-xs text-gray-500 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
+                    {job.period}
+                  </span>
+                )}
               </div>
 
               <ul className="space-y-3 mb-6">

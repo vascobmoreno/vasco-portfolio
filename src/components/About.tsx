@@ -3,7 +3,7 @@ import { useRef } from 'react';
 import SectionHeading from './SectionHeading';
 
 const highlights = [
-  { value: '25', label: 'Years Old' },
+  { value: '26', label: 'Years Old' },
   { value: 'BSc', label: 'Software Engineering' },
   { value: '3+', label: 'Languages Spoken' },
 ];
